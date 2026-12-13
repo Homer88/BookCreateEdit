@@ -8,11 +8,11 @@ set(CMAKE_AUTOMOC ON)
 find_package(Qt5 REQUIRED COMPONENTS Widgets Xml)
 
 set(SOURCES
-    pdfformat.cpp
+    pdfFormat.cpp
 )
 
 set(HEADERS
-    pdfformat.h
+    pdfFormat.h
 )
 
 add_library(${PROJECT_NAME} SHARED ${SOURCES} ${HEADERS})

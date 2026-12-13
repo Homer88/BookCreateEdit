@@ -8,11 +8,11 @@ set(CMAKE_AUTOMOC ON)
 find_package(Qt5 REQUIRED COMPONENTS Widgets Xml)
 
 set(SOURCES
-    fb3format.cpp
+    fb3Format.cpp
 )
 
 set(HEADERS
-    fb3format.h
+    fb3Format.h
 )
 
 add_library(${PROJECT_NAME} SHARED ${SOURCES} ${HEADERS})

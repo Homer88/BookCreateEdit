@@ -1,4 +1,4 @@
-﻿#include "hlpformat.h"
+﻿#include "hlpFormat.h"
 #include "BookDocument.h"
 #include "HtmlConverter.h"
 #include "converter/rtf2html.h"

@@ -8,11 +8,11 @@ set(CMAKE_AUTOMOC ON)
 find_package(Qt5 REQUIRED COMPONENTS Widgets Xml)
 
 set(SOURCES
-    helpandmainformat.cpp
+    helpandmainFormat.cpp
 )
 
 set(HEADERS
-    helpandmainformat.h
+    helpandmainFormat.h
 )
 
 add_library(${PROJECT_NAME} SHARED ${SOURCES} ${HEADERS})

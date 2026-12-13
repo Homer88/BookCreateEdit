@@ -8,7 +8,7 @@ set(CMAKE_AUTOMOC ON)
 find_package(Qt5 REQUIRED COMPONENTS Widgets Xml Gui)
 
 set(SOURCES
-    hlpformat.cpp
+    hlpFormat.cpp
     converter/rtf2html.cpp
     converter/wmf2png.cpp
     converter/mrb2png.cpp
@@ -18,7 +18,7 @@ set(SOURCES
 )
 
 set(HEADERS
-    hlpformat.h
+    hlpFormat.h
     converter/rtf2html.h
     converter/wmf2png.h
     converter/mrb2png.h

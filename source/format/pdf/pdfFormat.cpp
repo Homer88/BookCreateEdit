@@ -1,4 +1,4 @@
-﻿#include "pdfformat.h"
+﻿#include "pdfFormat.h"
 #include "BookDocument.h"
 
 #include <QFile>
