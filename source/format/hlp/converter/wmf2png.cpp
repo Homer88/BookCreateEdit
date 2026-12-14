@@ -8,10 +8,11 @@
 #ifndef WIN32_LEAN_AND_MEAN
 #define WIN32_LEAN_AND_MEAN
 #endif
+#ifdef _WIN32
 #include <windows.h>
 #include <olectl.h>
 #include <gdiplus.h>
-
+#endif
 namespace Hlp {
 
 using namespace Gdiplus;

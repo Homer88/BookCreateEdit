@@ -75,9 +75,10 @@ target_include_directories(${PROJECT_NAME} PRIVATE
     ${CMAKE_SOURCE_DIR}/source
     ${CMAKE_SOURCE_DIR}/source/interfaces
 )
-
+add_subdirectory(${CMAKE_SOURCE_DIR}/source/core core)
 add_subdirectory(${CMAKE_SOURCE_DIR}/source/format formats)
 add_subdirectory(${CMAKE_SOURCE_DIR}/source/plugin plugins)
+
 
 add_custom_command(TARGET ${PROJECT_NAME} POST_BUILD
     COMMAND ${CMAKE_COMMAND} -E copy_directory
